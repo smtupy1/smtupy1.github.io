@@ -1,0 +1,13 @@
+# This repo is PUBLIC and GitHub Pages serves it. Never commit financial
+# data or credentials here. These patterns are a safety net, not a licence
+# to be careless -- prefer keeping exports outside the repo entirely.
+*.csv
+*.json
+!package.json
+.env
+session.json
+session.pickle
+__pycache__/
+*.pyc
+.venv/
+venv/

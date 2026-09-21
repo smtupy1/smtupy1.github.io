@@ -1,0 +1,3 @@
+requests>=2.31
+# Optional: only needed if you pass --totp-secret for unattended logins.
+pyotp>=2.9
